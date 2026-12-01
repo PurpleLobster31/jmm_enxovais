@@ -18,7 +18,6 @@ export function Sobre() {
         <div className="sobre__texto" data-revelar>
           <p className="sobretitulo">Sobre a loja</p>
           <h2>Uma loja de bairro, feita de cuidado</h2>
-          <p>A JMM Enxovais existe desde {loja.desde}, na Rua Bresser, no Brás.</p>
           <p>
             O nosso diferencial sempre foi o <strong>acolhimento e a atenção no atendimento</strong>. Venha conhecer os
             produtos de perto e conte com a gente para escolher.

@@ -22,7 +22,7 @@ export function Inicio() {
       <div className="container inicio__grade">
         <div className="inicio__texto">
           <p className="sobretitulo">
-            <Icone nome="coracao" tamanho={16} /> Desde {loja.desde} no Brás
+            <Icone nome="coracao" tamanho={20} />Desde {loja.desde}
           </p>
           <h1>
             Aconchego para <em>cada canto</em> da sua casa
