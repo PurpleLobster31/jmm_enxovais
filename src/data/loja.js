@@ -31,17 +31,6 @@ export const categorias = [
   { nome: 'Utensílios', texto: 'Para a cozinha e o dia a dia.', imagem: 'categoria-utensilios.webp' },
 ];
 
-export const galeria = [
-  { imagem: 'galeria-manta-flora.webp', alt: 'Manta estampada em tons de vermelho sobre cama de casal' },
-  { imagem: 'galeria-toalha-redonda.webp', alt: 'Toalha de mesa redonda bege em mesa posta' },
-  { imagem: 'galeria-pano-renda.webp', alt: 'Pano de prato branco com barrado decorado' },
-  { imagem: 'galeria-manta-infantil.webp', alt: 'Manta infantil azul com estampa de sol e estrelas' },
-  { imagem: 'galeria-toalha-tulipa.webp', alt: 'Toalha de mesa branca de renda com tulipas' },
-  { imagem: 'galeria-toalhas-azuis.webp', alt: 'Pilha de panos brancos com detalhe xadrez azul' },
-  { imagem: 'galeria-capa-travesseiro.webp', alt: 'Travesseiros com capa impermeável' },
-  { imagem: 'galeria-toalha-infantil.webp', alt: 'Toalha infantil azul com estampa de personagem' },
-];
-
 // Marcas sem arquivo de logo aparecem pelo nome.
 export const marcas = [
   { nome: 'Camesa', logo: 'marca-camesa.webp' },

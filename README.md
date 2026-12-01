@@ -26,10 +26,10 @@ npm run preview  # testa localmente o conteúdo de dist/
 
 ```
 index.html             Casca da página: <head> (com {{marcadores}}) e <div id="raiz">
-src/data/loja.js       Dados da loja: contatos, horários, categorias, galeria, marcas
+src/data/loja.js       Dados da loja: contatos, horários, categorias, marcas
 src/data/links.js      Links derivados (WhatsApp, mapa, rota, Instagram)
 src/App.jsx            Monta a página com as seções
-src/components/        Uma seção por arquivo (Topo, Inicio, Categorias, Sobre, Galeria...)
+src/components/        Uma seção por arquivo (Topo, Inicio, Categorias, Sobre, Marcas...)
 src/hooks/, src/lib/   Comportamentos (surgir ao rolar, menu ativo, loja aberta/fechada)
 src/main.jsx           Entrada do navegador
 src/entry-server.jsx   Entrada do build para pré-renderizar o HTML
@@ -43,7 +43,7 @@ JMM imagens/        Originais de logos e fotos (não usados diretamente pelo sit
 
 ## Como atualizar o conteúdo
 
-- Telefone, horários, marcas, categorias e galeria: editar `src/data/loja.js`.
+- Telefone, horários, marcas e categorias: editar `src/data/loja.js`.
 - Textos das seções: editar o componente da seção em `src/components/`.
 - Foto nova: salvar em `src/assets/images/` (WebP, até cerca de 900 px de largura, nome sem espaços nem acentos) e citar o arquivo em `loja.js`.
 - Depois: `npm run build`, conferir com `npm run preview` e publicar.

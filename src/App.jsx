@@ -1,7 +1,6 @@
 import { BotaoWhatsapp } from './components/BotaoWhatsapp.jsx';
 import { Categorias } from './components/Categorias.jsx';
 import { Contato } from './components/Contato.jsx';
-import { Galeria } from './components/Galeria.jsx';
 import { Inicio } from './components/Inicio.jsx';
 import { Localizacao } from './components/Localizacao.jsx';
 import { Marcas } from './components/Marcas.jsx';
@@ -23,7 +22,6 @@ export function App() {
         <Inicio />
         <Categorias />
         <Sobre />
-        <Galeria />
         <Marcas />
         <Localizacao />
         <Contato />

@@ -5,7 +5,7 @@
 - [x] Vite configurado
 - [x] README, AGENTS.md, .gitignore, .editorconfig
 - [x] Guia inicial de deploy na Hostgator
-- [ ] Primeiro commit
+- [x] Primeiro commit
 - [ ] Repositório remoto (ex.: GitHub), se desejado
 
 ## Fase 2 — Requisitos e tecnologia
@@ -31,7 +31,9 @@
 - [x] Estilos base e tokens
 - [x] Cabeçalho e navegação
 - [x] Dados da loja (marcas, categorias, horários) em arquivo separado
-- [x] Início, categorias, sobre, galeria e marcas
+- [x] Início, categorias, sobre e marcas
+- [x] Início em faixa inteira e remoção da galeria (01/12/2026)
+- [ ] Últimos posts do Instagram no fim da página
 - [x] Localização (mapa e "Como chegar")
 - [x] Contato (WhatsApp e Instagram)
 - [x] Rodapé

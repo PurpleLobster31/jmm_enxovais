@@ -8,13 +8,14 @@
 Voltar ao ar com uma experiência limpa e atrativa no celular e no computador, em que o visitante conhece a loja, vê as principais marcas, descobre onde fica e fala com a loja.
 
 ## Seções da página
-1. **Início**: logo, chamada principal, botão de WhatsApp.
+1. **Início**: faixa com foto de ponta a ponta, chamada principal, botão de WhatsApp.
 2. **Categorias**: cama, mesa, banho, infantil, utensílios.
 3. **Sobre**: apresentação da loja.
-4. **Galeria**: fotos de produtos.
-5. **Marcas**: principais marcas trabalhadas.
-6. **Localização**: mapa incorporado e botão "Como chegar".
-7. **Contato**: WhatsApp e Instagram.
+4. **Marcas**: principais marcas trabalhadas.
+5. **Localização**: mapa incorporado e botão "Como chegar".
+6. **Contato**: WhatsApp e Instagram.
+
+A galeria de fotos foi removida em 01/12/2026. Pedido em aberto: mostrar os últimos posts do Instagram no fim da página.
 
 ## Fora do escopo agora
 Venda online, carrinho, preços, login, formulário com envio por servidor, painel administrativo.

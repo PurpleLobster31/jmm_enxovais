@@ -4,9 +4,21 @@ import { imagem } from '../lib/imagens.js';
 import { Icone } from './Icone.jsx';
 import { StatusLoja } from './StatusLoja.jsx';
 
+// Foto em faixa de ponta a ponta. No celular ela vem em cima do texto; no computador fica ao fundo.
 export function Inicio() {
   return (
     <section id="inicio" className="inicio">
+      <div className="inicio__midia">
+        <img
+          className="inicio__foto"
+          src={imagem('inicio-1920.webp')}
+          srcSet={`${imagem('inicio-900.webp')} 900w, ${imagem('inicio-1920.webp')} 1920w`}
+          sizes="100vw"
+          alt=""
+          fetchPriority="high"
+        />
+      </div>
+
       <div className="container inicio__grade">
         <div className="inicio__texto">
           <p className="sobretitulo">
@@ -30,23 +42,13 @@ export function Inicio() {
           </div>
         </div>
 
-        <div className="inicio__midia">
-          <img
-            className="inicio__foto"
-            src={imagem('inicio-1920.webp')}
-            srcSet={`${imagem('inicio-900.webp')} 900w, ${imagem('inicio-1920.webp')} 1920w`}
-            sizes="(min-width: 900px) 50vw, 100vw"
-            alt=""
-            fetchPriority="high"
-          />
-          <div className="inicio__cartao">
-            <span className="inicio__cartao-icone" aria-hidden="true">
-              <Icone nome="mapa" tamanho={20} />
-            </span>
-            <div>
-              <p className="inicio__cartao-titulo">{loja.endereco.rua}</p>
-              <StatusLoja className="inicio__status" />
-            </div>
+        <div className="inicio__cartao">
+          <span className="inicio__cartao-icone" aria-hidden="true">
+            <Icone nome="mapa" tamanho={20} />
+          </span>
+          <div>
+            <p className="inicio__cartao-titulo">{loja.endereco.rua}</p>
+            <StatusLoja className="inicio__status" />
           </div>
         </div>
       </div>

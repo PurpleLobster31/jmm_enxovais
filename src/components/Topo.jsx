@@ -7,7 +7,6 @@ import { Icone } from './Icone.jsx';
 export const SECOES = [
   { id: 'categorias', nome: 'Produtos' },
   { id: 'sobre', nome: 'Sobre' },
-  { id: 'galeria', nome: 'Galeria' },
   { id: 'marcas', nome: 'Marcas' },
   { id: 'localizacao', nome: 'Localização' },
 ];
