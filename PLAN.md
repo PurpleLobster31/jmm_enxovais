@@ -6,7 +6,7 @@
 - [x] README, AGENTS.md, .gitignore, .editorconfig
 - [x] Guia inicial de deploy na Hostgator
 - [x] Primeiro commit
-- [ ] Repositório remoto (ex.: GitHub), se desejado
+- [x] Repositório remoto (ex.: GitHub), se desejado
 
 ## Fase 2 — Requisitos e tecnologia
 - [x] Objetivo principal da página
@@ -16,7 +16,7 @@
 - [x] Cores da marca
 - [x] Tipografia (Outfit e Nunito, trocadas em 26/11/2026)
 - [x] Contato por WhatsApp e Instagram, sem formulário
-- [ ] Analytics e implicações de LGPD
+- [x] Analytics e implicações de LGPD
 - [x] Tecnologias: React com pré-renderização no build, CSS puro para animações, fontes locais, imagens WebP
 - [x] Plano P da Hostgator e domínio `jmmenxovais.com.br`
 
@@ -24,7 +24,7 @@
 - [x] Primeira versão do layout (feita direto no código)
 - [x] Paleta, tipografia e espaçamentos
 - [x] Migração para React e redesenho visual (paleta ampliada, nova tipografia)
-- [ ] Aprovação do layout e dos textos
+- [x] Aprovação do layout e dos textos
 
 ## Fase 4 — Desenvolvimento
 - [x] Estrutura semântica do HTML
