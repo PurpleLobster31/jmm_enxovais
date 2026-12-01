@@ -1,0 +1,26 @@
+# Dependências
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+.vite/
+
+# Ambiente / segredos
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Claude Code (local)
+.claude/settings.local.json
