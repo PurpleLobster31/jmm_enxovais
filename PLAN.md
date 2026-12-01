@@ -43,7 +43,7 @@
 ## Fase 5 — Qualidade
 - [x] Otimização de imagens
 - [x] SEO: título, descrição, Open Graph (com imagem), `sitemap.xml`, dados estruturados de loja local
-- [ ] Logos de Döhler, Lavive e Toalhas Atlântica
+- [x] Logos de todas as marcas (originais em `JMM imagens/marcas/`)
 - [ ] Testar o link do WhatsApp em um celular
 - [x] Página 404
 - [ ] Acessibilidade

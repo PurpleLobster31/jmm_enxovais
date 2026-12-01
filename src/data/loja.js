@@ -31,11 +31,21 @@ export const categorias = [
   { nome: 'Utensílios', texto: 'Para a cozinha e o dia a dia.', imagem: 'categoria-utensilios.webp' },
 ];
 
+// Marcas em destaque (as mais conhecidas); a loja trabalha com outras também.
 // Marcas sem arquivo de logo aparecem pelo nome.
 export const marcas = [
   { nome: 'Camesa', logo: 'marca-camesa.webp' },
   { nome: 'Jolitex Ternille', logo: 'marca-jolitex.webp' },
-  { nome: 'Döhler' },
-  { nome: 'Lavive' },
-  { nome: 'Toalhas Atlântica' },
+  { nome: 'Döhler', logo: 'marca-dohler.webp' },
+  { nome: 'Lavive', logo: 'marca-lavive.webp' },
+  { nome: 'Toalhas Atlântica', logo: 'marca-atlantica.webp' },
+  { nome: 'Filato Home', logo: 'marca-filato.webp' },
+  { nome: 'Benevides e Bertato', logo: 'marca-benevides-bertato.webp' },
+  { nome: 'M&C Cortinas', logo: 'marca-mc-cortinas.svg' },
+  { nome: 'Love4Home', logo: 'marca-love4home.webp' },
+  { nome: 'Sultan', logo: 'marca-sultan.webp' },
+  { nome: 'Teka', logo: 'marca-teka.webp' },
+  { nome: 'Andreza', logo: 'marca-andreza.webp' },
+  { nome: 'Oásis', logo: 'marca-oasis.webp' },
+  { nome: 'Lancer', logo: 'marca-lancer.webp' },
 ];

@@ -42,7 +42,7 @@ Tipografia: **Outfit** nos títulos (geométrica, como o "JMM" do logo) e **Nuni
 ## Imagens
 Originais em `JMM imagens/` (usados no site anterior):
 - Logo (`logo_grande_jmm.png`) e `favicon.png`.
-- Logos de marcas: Camesa e Jolitex Ternille.
+- Logos de marcas: todas as 14 da lista em `src/data/loja.js`, originais em `JMM imagens/marcas/` (M&C Cortinas veio do SVG do site da marca).
 - Fotos de ambientes e texturas (nomes indicam Unsplash e Pixabay).
 - `produtos/`: fotos de produtos. Muitas são pequenas (cerca de 750×900 ou menos), boas para cartões e galeria, não para banners grandes.
 
@@ -57,6 +57,5 @@ Mantidos em `src/data/loja.js`.
 
 ## Informações pendentes
 - [ ] Onde o domínio `jmmenxovais.com.br` está registrado e se há e-mails nele
-- [ ] Logos de Döhler, Lavive e Toalhas Atlântica (hoje aparecem pelo nome)
 - [ ] Fotos atuais dos produtos e da loja (as atuais são provisórias)
 - [ ] Revisão dos textos pelo dono da loja

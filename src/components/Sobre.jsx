@@ -1,4 +1,4 @@
-import { loja, marcas } from '../data/loja.js';
+import { loja } from '../data/loja.js';
 import { imagem } from '../lib/imagens.js';
 import { Icone } from './Icone.jsx';
 
@@ -6,7 +6,7 @@ export function Sobre() {
   const destaques = [
     { icone: 'casa', titulo: `Desde ${loja.desde}`, texto: 'Na Rua Bresser, no coração do Brás.' },
     { icone: 'coracao', titulo: 'Atendimento acolhedor', texto: 'Atenção para ajudar você a escolher.' },
-    { icone: 'selo', titulo: `${marcas.length} marcas`, texto: 'Fabricantes conhecidos e de confiança.' },
+    { icone: 'selo', titulo: 'Diversas marcas', texto: 'Fabricantes conhecidos e de confiança.' },
   ];
 
   return (

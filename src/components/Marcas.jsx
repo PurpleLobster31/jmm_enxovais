@@ -17,6 +17,7 @@ export function Marcas() {
         <header className="secao__cabeca" data-revelar>
           <p className="sobretitulo">Marcas</p>
           <h2>Trabalhamos com quem entende de enxoval</h2>
+          <p className="secao__apoio">Algumas das marcas mais conhecidas que você encontra na loja, entre muitas outras.</p>
         </header>
       </div>
       <div className="marcas" data-revelar>
