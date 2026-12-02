@@ -42,7 +42,7 @@ Tipografia: **Outfit** nos títulos (geométrica, como o "JMM" do logo) e **Nuni
 ## Imagens
 Originais em `JMM imagens/` (usados no site anterior):
 - Logo (`logo_grande_jmm.png`) e `favicon.png`.
-- Logos de marcas: todas as 14 da lista em `src/data/loja.js`, originais em `JMM imagens/marcas/` (M&C Cortinas veio do SVG do site da marca).
+- Logos de marcas: todas as 18 da lista em `src/data/loja.js`, originais em `JMM imagens/marcas/` (M&C Cortinas veio do SVG do site da marca).
 - Fotos de ambientes e texturas (nomes indicam Unsplash e Pixabay).
 - `produtos/`: fotos de produtos. Muitas são pequenas (cerca de 750×900 ou menos), boas para cartões e galeria, não para banners grandes.
 

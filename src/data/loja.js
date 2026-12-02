@@ -48,4 +48,8 @@ export const marcas = [
   { nome: 'Andreza', logo: 'marca-andreza.webp' },
   { nome: 'Oásis', logo: 'marca-oasis.webp' },
   { nome: 'Lancer', logo: 'marca-lancer.webp' },
+  { nome: 'Kacyumara', logo: 'marca-kacyumara.webp' },
+  { nome: 'Dianneli', logo: 'marca-dianneli.webp' },
+  { nome: 'Buettner', logo: 'marca-buettner.webp' },
+  { nome: 'Beka', logo: 'marca-beka.webp' },
 ];
